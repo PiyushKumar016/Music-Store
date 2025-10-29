@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="icon" type="image/png" href="/images/soundwave_logo.png">
+    <title><%= title %></title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <style>
+        .scrollbar-hide::-webkit-scrollbar {
+            display: none;
+        }
+
+        .scrollbar-hide {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+
+        .text-shadow-strong {
+            text-shadow: 0 4px 8px rgba(0, 0, 0, 0.8), 0 0 20px rgba(168, 85, 247, 0.7);
+        }
+    </style>
+</head>
+
+<body class="bg-[#121212] text-[#a7a7a7] font-sans">
+    <header class="flex h-[70px] w-full bg-[#1E1E1E] border-b border-[#3e3e3e] fixed top-0 left-0 z-10">
+        <section class="flex justify-start items-center w-[30%] pl-5 gap-3">
+            <img src="/images/soundwave_logo.png" alt="SoundWave Logo"
+                class="h-[40px] w-auto cursor-pointer transition-transform duration-300 ease-in-out hover:scale-110">
+            <h1
+                class="cursor-pointer hover:text-[#be53fc] transition-colors duration-300 ease-in-out text-2xl font-bold">
+                SoundWave
+            </h1>
+        </section>
+
+        <search class="flex justify-center items-center w-[40%]">
+            <div class="relative w-[80%] h-[40px]">
+                <span class="absolute inset-y-0 left-3 flex items-center pointer-events-none">
+                    <i data-lucide="search" class="h-5 w-5 text-[#a7a7a7]"></i>
+                </span>
+                <input type="text" placeholder="Find Music Of Your Taste"
+                    class="w-full h-[40px] bg-[#121212] rounded-full pl-10 pr-5 outline-none 
+                    border border-[#3e3e3e] text-[#a7a7a7] 
+                    focus:border-[#be53fc] focus:shadow-[0_0_10px_2px_rgba(190,83,252,0.4)] focus:text-[#e3b8fc] 
+                    transition-colors duration-300 ease-in-out" />
+            </div>
+        </search>
+
+        <section class="flex justify-end items-center w-[30%] pr-5 gap-5 text-lg">
+            <i data-lucide="settings"
+                class="h-6 w-6 cursor-pointer hover:text-[#be53fc] transition-colors duration-300 ease-in-out"
+                title="Settings"></i>
+            <i data-lucide="upload"
+                class="h-6 w-6 cursor-pointer hover:text-[#be53fc] transition-colors duration-300 ease-in-out"
+                title="Upload"></i>
+            <h3 class="cursor-pointer hover:text-[#be53fc] transition-colors duration-300 ease-in-out font-medium">
+                Login</h3>
+            <h3 class="cursor-pointer hover:text-[#be53fc] transition-colors duration-300 ease-in-out font-medium">
+                SignUp</h3>
+        </section>
+    </header>
+
+    <nav
+    class="h-full w-[250px] bg-[#1E1E1E] fixed top-[70px] left-0 flex flex-col items-center pt-8 gap-3 border-r border-[#3e3e3e]">
+
+    <a href="/" class="w-[200px]">
+        <div
+            class="h-[40px] w-full flex justify-start cursor-pointer items-center gap-4 text-[#be53fc] bg-[#2a2a2a] rounded-md p-2 pl-5 font-semibold">
+            <i data-lucide="home" class="h-5 w-5"></i>
+            <h2 class="text-base">Home</h2>
+        </div>
+    </a>
+
+    <a href="/playlists" class="w-[200px]">
+        <div
+            class="h-[40px] w-full flex justify-start cursor-pointer items-center gap-4 hover:text-[#be53fc] transition-colors duration-300 ease-in-out hover:bg-[#2a2a2a] rounded-md p-2 pl-5">
+            <i data-lucide="library" class="h-5 w-5"></i>
+            <h2 class="text-base">Library</h2>
+        </div>
+    </a>
+
+    <a href="/liked" class="w-[200px]">
+        <div
+            class="h-[40px] w-full flex justify-start cursor-pointer items-center gap-4 hover:text-[#be53fc] transition-colors duration-300 ease-in-out hover:bg-[#2a2a2a] rounded-md p-2 pl-5">
+            <i data-lucide="heart" class="h-5 w-5"></i>
+            <h2 class="text-base">Liked Songs</h2>
+        </div>
+    </a>
+
+    <a href="/settings" class="w-[200px]">
+        <div
+            class="h-[40px] w-full flex justify-start cursor-pointer items-center gap-4 hover:text-[#be53fc] transition-colors duration-300 ease-in-out hover:bg-[#2a2a2a] rounded-md p-2 pl-5">
+            <i data-lucide="settings" class="h-5 w-5"></i>
+            <h2 class="text-base">Settings</h2>
+        </div>
+    </a>
+
+</nav>
+
+
+    <main class="ml-[250px] mt-[70px] p-8 w-[calc(100vw-250px)] h-[calc(100vh-70px)] overflow-y-auto">
+        <section class="flex flex-col justify-center items-center relative rounded-[20px] mb-10">
+            <img src="/images/banner.jpg" alt="Music Banner"
+                class="w-full h-[350px] rounded-[20px] object-cover shadow-2xl shadow-black/80 ">
+            <h2 class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 
+                flex items-center gap-3 text-6xl font-extrabold text-[#fff] text-shadow-strong whitespace-nowrap">
+                <i data-lucide="audio-waveform" class="h-12 w-12 text-[#d174fc]"></i> Enjoy The Tunes
+            </h2>
+        </section>
+
+        <div id="popup"
+            class="fixed top-0 left-0 w-full h-full bg-black bg-opacity-50 flex justify-center items-center z-20 hidden">
+            <div id="selectPlaylist" class="bg-[#1E1E1E] rounded-xl p-6 w-[500px] shadow-2xl border border-[#3e3e3e]">
+                <h2 class="text-2xl font-bold mb-5 text-center text-[#be53fc]">Select Playlist To Add Song</h2>
+                <form id="playlistForm" action="/add-to-playlist" method="POST" class="flex flex-col gap-6">
+                    <input type="hidden" name="songId">
+                    <div id="playlistGrid"
+                        class="grid grid-cols-2 gap-4 max-h-[300px] overflow-y-auto scrollbar-thin scrollbar-thumb-[#be53fc] scrollbar-track-[#2a2a2a]">
+                        <% playlists.forEach((playlist)=> { %>
+                            <label for="playlist_<%= playlist.id %>" class="relative flex items-center gap-4 bg-[#121212] border border-[#3e3e3e] rounded-lg p-3 
+                   cursor-pointer hover:border-[#be53fc] hover:shadow-[0_0_10px_2px_rgba(190,83,252,0.3)]
+                   transition-all duration-300 ease-in-out group">
+                                <input type="radio" name="playlists[]" id="playlist_<%= playlist.id %>"
+                                    value="<%= playlist.id %>" class="hidden peer">
+                                <img src="<%= playlist.image || '/images/default_playlist.png' %>" alt="<%= playlist.name %>"
+                                    class="w-14 h-14 object-cover rounded-md border border-[#3e3e3e] group-hover:border-[#be53fc] transition">
+                                <span class="text-white text-lg font-medium group-hover:text-[#be53fc]">
+                                    <%= playlist.name %>
+                                </span>
+                                <div
+                                    class="absolute inset-0 rounded-lg border-2 border-transparent peer-checked:border-[#be53fc]">
+                                </div>
+                            </label>
+                        <% }) %>
+                    </div>
+
+                    <div class="flex justify-end gap-4 mt-6">
+                        <button type="button" id="cancelBtn" onclick="document.getElementById('popup').style.display='none'"
+                            class="px-5 py-2 bg-gray-600 text-white rounded-md hover:bg-gray-700 transition-colors duration-300">
+                            Cancel
+                        </button>
+                        <button type="submit"
+                            class="px-5 py-2 bg-[#be53fc] text-white rounded-md hover:bg-[#af24ff] transition-colors duration-300">
+                            Add
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+
+        <div id="top-songs" class="mt-10">
+            <div id="songs-container"
+                class="flex flex-col bg-[#1E1E1E] rounded-xl border border-[#3e3e3e] shadow-xl shadow-black/50 overflow-x-auto py-6 px-4">
+                <h2 class="text-3xl font-bold ml-2 text-white mb-6 flex-shrink-0">Top Songs</h2>
+                <div class="flex space-x-6 overflow-x-auto pb-4 scrollbar-hide">
+                    <% topSongs.forEach((song)=> { %>
+                        <div class="group min-w-[220px] bg-[#2a2a2a] p-4 rounded-lg shadow-md cursor-pointer flex-shrink-0
+                            transform transition-transform duration-500 ease-in-out hover:scale-105">
+                            <div class="relative overflow-hidden rounded-md mb-4">
+                                <a href="/music/<%= song.id %>">
+                                    <img src="<%= song.image %>" alt="Song Cover"
+                                        class="w-full h-48 object-cover rounded-md transition-transform duration-500 ease-in-out group-hover:scale-110">
+                                </a>
+                                <div
+                                    class="absolute inset-0 bg-black bg-opacity-30 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-500 gap-4">
+                                    <a href="/like/<%= song.id %>" title="Like Song"
+                                        class="p-2 rounded-full hover:bg-white/10 transition-colors duration-200"
+                                        method="POST">
+                                        <i data-lucide="heart"
+                                            class="h-9 w-9 text-white hover:text-[#be53fc] transition-colors duration-200"></i>
+                                    </a>
+                                    <a href="/music/<%= song.id %>" title="Play Song"
+                                        class="h-14 w-14 bg-[#be53fc] rounded-full flex items-center justify-center shadow-lg hover:shadow-xl transition-all duration-300">
+                                        <i data-lucide="play" class="h-7 w-7 text-white"></i>
+                                    </a>
+                                    <i data-lucide="list-plus" onclick="openPlaylistPopup('<%= song.id %>')"
+                                        class="h-9 w-9 text-white hover:text-[#be53fc] transition-colors duration-200"></i>
+                                </div>
+                            </div>
+                            <h3 class="text-lg font-semibold text-[#e3b8fc] mb-2 truncate"><%= song.name %></h3>
+                            <p class="text-sm text-[#a7a7a7] mb-1 transition-colors duration-300 hover:text-[#e3b8fc]">
+                                Artist: <%= song.artist %>
+                            </p>
+                            <p
+                                class="text-sm text-[#a7a7a7] transition-colors duration-300 hover:text-[#e3b8fc] truncate">
+                                Album: <%= song.album %>
+                            </p>
+                        </div>
+                    <% }) %>
+                </div>
+            </div>
+        </div>
+
+        <div id="recommended-songs" class="mt-10">
+            <div id="songs-container-2"
+                class="flex flex-col bg-[#1E1E1E] rounded-xl border border-[#3e3e3e] shadow-xl shadow-black/50 overflow-x-auto py-6 px-4">
+                <h2 class="text-3xl font-bold ml-2 text-white mb-6 flex-shrink-0">Recommended</h2>
+                <div class="flex space-x-6 overflow-x-auto pb-4 scrollbar-hide">
+                    <% topSongs.forEach((song)=> { %>
+                        <div class="group min-w-[220px] bg-[#2a2a2a] p-4 rounded-lg shadow-md cursor-pointer flex-shrink-0
+                            transform transition-transform duration-500 ease-in-out hover:scale-105">
+                            <div class="relative overflow-hidden rounded-md mb-4">
+                                <a href="/music/<%= song.id %>">
+                                    <img src="<%= song.image %>" alt="Song Cover"
+                                        class="w-full h-48 object-cover rounded-md transition-transform duration-500 ease-in-out group-hover:scale-110">
+                                </a>
+                                <div
+                                    class="absolute inset-0 bg-black bg-opacity-30 flex items-center justify-center opacity-0 group-hover:opacity-100 transition-opacity duration-500 gap-4">
+                                    <a href="/like/<%= song.id %>" title="Like Song"
+                                        class="p-2 rounded-full hover:bg-white/10 transition-colors duration-200"
+                                        method="POST">
+                                        <i data-lucide="heart"
+                                            class="h-9 w-9 text-white hover:text-[#be53fc] transition-colors duration-200"></i>
+                                    </a>
+                                    <a href="/music/<%= song.id %>" title="Play Song"
+                                        class="h-14 w-14 bg-[#be53fc] rounded-full flex items-center justify-center shadow-lg hover:shadow-xl transition-all duration-300">
+                                        <i data-lucide="play" class="h-7 w-7 text-white"></i>
+                                    </a>
+                                    <i data-lucide="list-plus" onclick="openPlaylistPopup('<%= song.id %>')"
+                                        class="h-9 w-9 text-white hover:text-[#be53fc] transition-colors duration-200"></i>
+                                </div>
+                            </div>
+                            <h3 class="text-lg font-semibold text-[#e3b8fc] mb-2 truncate"><%= song.name %></h3>
+                            <p class="text-sm text-[#a7a7a7] mb-1 transition-colors duration-300 hover:text-[#e3b8fc]">
+                                Artist: <%= song.artist %>
+                            </p>
+                            <p
+                                class="text-sm text-[#a7a7a7] transition-colors duration-300 hover:text-[#e3b8fc] truncate">
+                                Album: <%= song.album %>
+                            </p>
+                        </div>
+                    <% }) %>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script>
+        window.addEventListener('load', () => {
+            lucide.createIcons();
+        });
+
+        function openPlaylistPopup(songId) {
+            document.getElementById('popup').style.display = 'flex';
+            document.querySelector('input[name="songId"]').value = songId;
+        }
+    </script>
+</body>
+
+</html>

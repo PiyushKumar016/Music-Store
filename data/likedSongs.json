@@ -1,0 +1,62 @@
+[
+  {
+    "id": 9,
+    "name": "tumse pyaar karke",
+    "artist": "jubin nautiyal, payal dev",
+    "album": "tujhe kitna chahne lage hum",
+    "duration": "4:10",
+    "image": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b0/16/90/b0169025-971c-dda5-0771-9d6ea6d69f7c/8903431862204_cover.jpg/1200x630bb.jpg",
+    "file": "tumse_pyaar_karke.mp3",
+    "genre": "romantic"
+  },
+  {
+    "id": 10,
+    "name": "vaaste",
+    "artist": "dhvani bhanushali, nikhil d'souza",
+    "album": "vaaste",
+    "duration": "3:20",
+    "image": "https://i1.sndcdn.com/artworks-000596180771-gehlm5-t500x500.jpg",
+    "file": "vaaste.mp3",
+    "genre": "pop"
+  },
+  {
+    "id": 1,
+    "name": "bada samjhaya tenu",
+    "artist": "darshan raval",
+    "album": "bada samjhaya",
+    "duration": "3:45",
+    "image": "https://i.ytimg.com/vi/NgDDEb3KVXE/hq720.jpg?sqp=-oaymwEhCK4FEIIDSFryq4qpAxMIARUAAAAAGAElAADIQj0AgKJD&rs=AOn4CLAQm_Tw1XYoYMKnJzljcbFSulCaEw",
+    "file": "Dildarian - Amrinder Gill.mp3",
+    "genre": "pop"
+  },
+  {
+    "id": 3,
+    "name": "born to shine",
+    "artist": "diljit dosanjh",
+    "album": "born to shine",
+    "duration": "3:15",
+    "image": "https://i1.sndcdn.com/artworks-lGYLc5S62VC4ak3A-E01skA-t500x500.jpg",
+    "file": "born to shine.mp3",
+    "genre": "pop"
+  },
+  {
+    "id": 5,
+    "name": "pasoori",
+    "artist": "ali sadeeq, shae gill",
+    "album": "pasoori",
+    "duration": "4:00",
+    "image": "https://i.scdn.co/image/ab67616d0000b2733f3d35703bdcd917dad51c4f",
+    "file": "pasoori.mp3",
+    "genre": "folk"
+  },
+  {
+    "id": 6,
+    "name": "rataan lambiyan",
+    "artist": "jubin nautiyal, asees kaur",
+    "album": "shershaah",
+    "duration": "3:50",
+    "image": "https://c.saavncdn.com/222/Raataan-Lambiyan-From-Shershaah--Hindi-2021-20210729181107-500x500.jpg",
+    "file": "rataan_lambiyan.mp3",
+    "genre": "romantic"
+  }
+]

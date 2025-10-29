@@ -1,0 +1,36 @@
+[
+  {
+    "name": "romantic hits",
+    "id": 2,
+    "description": "The best romantic songs to set the mood and express your love.",
+    "image": "https://c.saavncdn.com/191/Kesariya-From-Brahmastra-Hindi-2022-20220717092820-500x500.jpg",
+    "songs": [
+      2,
+      6,
+      1,
+      1
+    ]
+  },
+  {
+    "name": "folk favorites",
+    "id": 3,
+    "description": "A selection of timeless folk songs that celebrate culture and tradition.",
+    "image": "https://i.scdn.co/image/ab67616d0000b2733f3d35703bdcd917dad51c4f",
+    "songs": [
+      5,
+      1,
+      1,
+      10
+    ]
+  },
+  {
+    "id": 247044,
+    "name": "elvish bhai",
+    "songs": [
+      8,
+      3
+    ],
+    "discription": "playlist for my favorite songs",
+    "image": "https://i.scdn.co/image/ab67616d0000b273c5235bfe3b5df640c64fab13"
+  }
+]
